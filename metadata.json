@@ -1,0 +1,6 @@
+{
+  "name": "Sunil Verma Portfolio",
+  "description": "Personal portfolio website for Sunil Verma, a media professional working with India News, specializing in social media content creation, video editing, creative design, and television news anchoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
